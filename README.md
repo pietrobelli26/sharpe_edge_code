@@ -9,7 +9,7 @@ Each video has its own folder with the Jupyter notebook shown on screen, so you 
 ## How it works
 
 - Every folder is **self-contained and independent** from the others: pick the video you are interested in and open its notebook.
-- Each notebook lists its dependencies in the first cell (`pip install ...`) and uses only relative paths, so it runs from scratch on any machine.
+- All the dependencies are listed in a single [`requirements.txt`](requirements.txt) and every notebook uses only relative paths, so it runs from scratch on any machine.
 - Market data comes from [`yfinance`](https://github.com/ranaroussi/yfinance) or from public Kaggle datasets downloaded automatically by the notebook.
 
 ## Getting started
@@ -21,11 +21,13 @@ cd sharpe_edge_code
 python -m venv .env
 source .env/bin/activate        # Windows: .env\Scripts\activate
 
-pip install jupyter             # then the packages listed in the notebook's first cell
+pip install -r requirements.txt
 jupyter lab
 ```
 
 Open the notebook of the video you want and run it top to bottom.
+
+> `TA-Lib` (used only by `logistic_regression/`) ships precompiled wheels on most platforms. If `pip` has to build it from source, install the C library first (for example `brew install ta-lib` on macOS) or see the [TA-Lib install guide](https://github.com/TA-Lib/ta-lib-python#installation).
 
 ## Repository structure
 

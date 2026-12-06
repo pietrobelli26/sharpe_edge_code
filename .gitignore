@@ -3,7 +3,6 @@
 
 # virtual env
 .env/
-requirements.txt
 
 # md files
 CLAUDE.md
