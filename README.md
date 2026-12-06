@@ -32,13 +32,14 @@ Open the notebook of the video you want and run it top to bottom.
 | Folder | Topic | Video |
 | --- | --- | --- |
 | [`logistic_regression/`](logistic_regression/) | Logistic regression for trading signals | [Watch](https://youtu.be/jh4OlQQUaMc) |
-| [`signal_filter_svm/`](signal_filter_svm/) | Meta-labeling: filtering trading signals with a SVM | [Watch](https://youtu.be/1_0d1peItok) |
-| [`prop_firm_monte_carlo/`](prop_firm_monte_carlo/) | Monte Carlo simulation of prop firm challenges | [Watch](https://youtu.be/DTVjwgob_E8) |
-| [`live_monitoring/`](live_monitoring/) | Monitoring a live strategy (alpha decay) | [Watch](https://youtu.be/CWOhChDdnn4) |
+| [`signal_filter_svm/`](signal_filter_svm/) | Meta-labeling with SVM | [Watch](https://youtu.be/1_0d1peItok) |
+| [`prop_firm_monte_carlo/`](prop_firm_monte_carlo/) | Simulation of prop firm challenges | [Watch](https://youtu.be/DTVjwgob_E8) |
+| [`live_monitoring/`](live_monitoring/) | Monitoring a live strategy | [Watch](https://youtu.be/CWOhChDdnn4) |
 | [`kalman_trend_filter/`](kalman_trend_filter/) | Trend filtering with a Kalman filter | [Watch](https://youtu.be/nhY9xfK540Q) |
 | [`portfolio_management/`](portfolio_management/) | Portfolio management | [Watch](https://youtu.be/XDnnBQqvQlE) |
-| [`market_regimes/`](market_regimes/) | Market regime classification | [Watch](https://youtu.be/dzGEf3QWmXU) |
-| [`pairs_trading/`](pairs_trading/) | Pairs trading: cointegration, hedge ratio and backtest | [Watch](https://youtu.be/_yrv7kb_CRY) |
+| [`market_regimes/`](market_regimes/) | Market regimes classification | [Watch](https://youtu.be/dzGEf3QWmXU) |
+| [`pairs_trading/`](pairs_trading/) | Pairs trading | [Watch](https://youtu.be/_yrv7kb_CRY) |
+| [`chart_patterns/`](chart_patterns/) | Chart patterns recognition | [Watch](https://youtu.be/VfGSTkoqh2I) |
 
 ## Disclaimer
 
