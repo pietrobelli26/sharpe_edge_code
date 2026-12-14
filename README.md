@@ -42,6 +42,7 @@ Open the notebook of the video you want and run it top to bottom.
 | [`market_regimes/`](market_regimes/) | Market regimes classification | [Watch](https://youtu.be/dzGEf3QWmXU) |
 | [`pairs_trading/`](pairs_trading/) | Pairs trading | [Watch](https://youtu.be/_yrv7kb_CRY) |
 | [`chart_patterns/`](chart_patterns/) | Chart patterns recognition | [Watch](https://youtu.be/VfGSTkoqh2I) |
+| [`statistics_trading/`](statistics_trading/) | Probability and statistics for trading | [Watch](https://youtu.be/kI0GG24V2so) |
 
 ## Disclaimer
 
