@@ -12,3 +12,5 @@ plotly
 TA-Lib>=0.6
 jupyter
 ipywidgets
+pytest
+-e .

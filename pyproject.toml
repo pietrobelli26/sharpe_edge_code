@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sharpelib"
+version = "0.1.0"
+description = "Shared code of the SharpeEdge notebooks"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "plotly", "yfinance"]
+
+[tool.setuptools]
+packages = ["sharpelib", "sharpelib.backtest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
