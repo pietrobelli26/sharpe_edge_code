@@ -10,7 +10,7 @@ Each video has its own folder in [`notebooks/`](notebooks/) with the Jupyter not
 
 - Every video folder is **independent** from the others: pick the video you are interested in and open its notebook.
 - All the dependencies, including `sharpelib` itself, are installed from a single [`requirements.txt`](requirements.txt), and every notebook uses only relative paths, so it runs from scratch on any machine.
-- Market data comes from [`yfinance`](https://github.com/ranaroussi/yfinance) or from public Kaggle datasets downloaded automatically by the notebook.
+- Market data comes from [`yfinance`](https://github.com/ranaroussi/yfinance), from the [Kenneth French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) or from public Kaggle datasets, all downloaded automatically by the notebooks.
 
 ## Getting started
 
@@ -44,6 +44,7 @@ Open the notebook of the video you want and run it top to bottom.
 | [`chart_patterns/`](notebooks/chart_patterns/) | Chart patterns recognition | [Watch](https://youtu.be/VfGSTkoqh2I) |
 | [`statistics_trading/`](notebooks/statistics_trading/) | Probability and statistics for trading | [Watch](https://youtu.be/kI0GG24V2so) |
 | [`backtester_demo/`](notebooks/backtester_demo/) | The event-driven backtester of `sharpelib` | [Watch](https://youtu.be/xwrg_JENTIk) |
+| [`capm_alpha_beta/`](notebooks/capm_alpha_beta/) | CAPM, alpha and beta | [Watch](https://youtu.be/C7Og9oKxjno) |
 
 ## Disclaimer
 

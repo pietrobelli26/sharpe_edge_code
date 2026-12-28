@@ -8,6 +8,7 @@ hmmlearn
 joblib
 yfinance
 kagglehub
+requests
 plotly
 TA-Lib>=0.6
 jupyter
